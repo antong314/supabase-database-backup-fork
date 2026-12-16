@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict afQjC070sMPuk7dpPV915Rz6h69Isubv1Z5aOeQlkWaEBC42hSwm98K0vPYa95x
+-- \restrict Nqkn6wpU3xGakrAtJLXQqO7Z6iNGx9gFh1WRF5TVZyAPlDcx0Ls609z4a55WuU3
 
 -- Dumped from database version 15.8
 -- Dumped by pg_dump version 17.12
@@ -1666,7 +1666,7 @@ COPY "public"."provider_review_images" ("id", "review_id", "storage_path", "posi
 --
 
 COPY "public"."whatsapp_listener_status" ("id", "status", "account_phone", "last_seen_at", "last_message_at", "updated_at") FROM stdin;
-1	awaiting_login	+14355138943	2026-12-15 17:45:20.496069+00	2026-12-12 02:03:56+00	2026-12-12 05:35:05.224132+00
+1	awaiting_login	+14355138943	2026-12-16 10:39:11.564669+00	2026-12-12 02:03:56+00	2026-12-12 05:35:05.224132+00
 \.
 
 
@@ -3038,6 +3038,6 @@ SELECT pg_catalog.setval('"public"."whatsapp_groups_ref_seq"', 17, true);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict afQjC070sMPuk7dpPV915Rz6h69Isubv1Z5aOeQlkWaEBC42hSwm98K0vPYa95x
+-- \unrestrict Nqkn6wpU3xGakrAtJLXQqO7Z6iNGx9gFh1WRF5TVZyAPlDcx0Ls609z4a55WuU3
 
 RESET ALL;
